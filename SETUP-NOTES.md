@@ -1,6 +1,12 @@
 ## SETUP NOTES
 **Verified with ubuntu 16.04**
 
+**Patch to VIPSTARCOINd**
+```
+cd [VIPSTARCOIN_dir]/src/rpc
+patch -u < [patch_dir]/VIPSTARCOINd_patch.diff
+make
+```
 **install package**
 ```
 apt-get install python-twisted-core
