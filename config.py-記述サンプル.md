@@ -74,7 +74,7 @@ DIFF_UPDATE_FREQUENCY = 86400   # Update the coindaemon difficulty once a day fo
 VDIFF_MIN_TARGET = 0.01         # Minimum target difficulty 
 VDIFF_MAX_TARGET = 16           # Maximum target difficulty 
 VDIFF_MIN_CHANGE = 0.1          # Minimum change of worker's difficulty if VDIFF_X2_TYPE=False and the final difficulty will be within the boundaries (VDIFF_MIN_TARGET, VDIFF_MAX_TARGET)
-VDIFF_TARGET_TIME = 15          # Target time per share (i.e. try to get 1 share per this many seconds)
-VDIFF_RETARGET_TIME = 30        # Check to see if we should retarget this often
+VDIFF_TARGET_TIME = 10          # Target time per share (i.e. try to get 1 share per this many seconds)
+VDIFF_RETARGET_TIME = 60        # Check to see if we should retarget this often
 VDIFF_VARIANCE_PERCENT = 30     # Allow average time to very this % from target without retarget
 ```
