@@ -36,7 +36,7 @@ PASSWORD_SALT = 'some_crazy_string'
 ```
 - MYSQLの情報を設定  
 DBNAMEはMPOSで作成済みのDBを指定  
-DB_MYSQL_HOSTがlocalhost以外の場合はMYSQLのbind-addressをコメントアウトする事を忘れずに
+DB_MYSQL_HOSTがlocalhost以外の場合はMYSQLのbind-addressを変更するかコメントアウトする事を忘れずに
 ```
 DB_MYSQL_HOST = 'localhost'
 DB_MYSQL_DBNAME = 'pooldb'
