@@ -54,10 +54,15 @@ COINBASE_EXTRAS = '/stratumPool/'           # Extra Descriptive String to incorp
 ```
 PREVHASH_REFRESH_INTERVAL = 5   # How often to check for new Blocks
 ```
-- 自分のプールにあわせて調整する。管理者の腕の見せ所
+- 自分のプールにあわせて調整する。管理者の腕の見せ所  
+VDIFF_MIN_CHANGEの項目が抜けていたので追加してください。
 ```
+# ******************** Pool Difficulty Settings *********************
+VDIFF_X2_TYPE = True            # Powers of 2 e.g. 2,4,8,16,32,64,128,256,512,1024
+VDIFF_FLOAT = False             # Use float difficulty
+
 # Pool Target (Base Difficulty)
-POOL_TARGET = 4                 # Pool-wide difficulty target int >= 1
+POOL_TARGET = 1                 # Pool-wide difficulty target int >= 1
 
 # Variable Difficulty Enable
 VARIABLE_DIFF = True            # Master variable difficulty enable
@@ -66,9 +71,10 @@ VARIABLE_DIFF = True            # Master variable difficulty enable
 #VARDIFF will start at the POOL_TARGET. It can go as low as the VDIFF_MIN and as high as min(VDIFF_MAX or coindaemons difficulty)
 USE_COINDAEMON_DIFF = False     # Set the maximum difficulty to the coindaemon difficulty. 
 DIFF_UPDATE_FREQUENCY = 86400   # Update the coindaemon difficulty once a day for the VARDIFF maximum
-VDIFF_MIN_TARGET = 16           # Minimum target difficulty 
-VDIFF_MAX_TARGET = 1024         # Maximum target difficulty 
+VDIFF_MIN_TARGET = 0.01         # Minimum target difficulty 
+VDIFF_MAX_TARGET = 16           # Maximum target difficulty 
+VDIFF_MIN_CHANGE = 0.1          # Minimum change of worker's difficulty if VDIFF_X2_TYPE=False and the final difficulty will be within the boundaries (VDIFF_MIN_TARGET, VDIFF_MAX_TARGET)
 VDIFF_TARGET_TIME = 15          # Target time per share (i.e. try to get 1 share per this many seconds)
-VDIFF_RETARGET_TIME = 120       # Check to see if we should retarget this often
+VDIFF_RETARGET_TIME = 30        # Check to see if we should retarget this often
 VDIFF_VARIANCE_PERCENT = 30     # Allow average time to very this % from target without retarget
 ```
